@@ -1,0 +1,194 @@
+{
+	"id": "a6f84a81-73d0-4aa7-9064-96d8dbb4a061",
+	"name": "Post",
+	"timestamp": "2026-04-07T15:08:54.924Z",
+	"collection_id": "28912620-ce04a315-9cef-4d94-b889-f95e45935ddb",
+	"folder_id": 0,
+	"environment_id": "28912620-93033d39-e8b3-4a64-9ac8-dd8e5d4e8665",
+	"totalPass": 12,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-04-07T15:08:52.888Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "9605f69c-31b8-4a13-a602-47273791dd7b",
+			"name": "Get a posts",
+			"url": "https://jsonplaceholder.typicode.com//posts",
+			"time": 233,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response body is success": true,
+				"Content-Type is present": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is success": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				233
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response body is success": true,
+					"Content-Type is present": true
+				}
+			]
+		},
+		{
+			"id": "e06df509-b655-4024-87a0-2facedd47080",
+			"name": "Create a post",
+			"url": "https://jsonplaceholder.typicode.com//posts",
+			"time": 403,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Successful POST request": true,
+				"Status code name has string": true,
+				"Response body success": true,
+				"Content-Type is present": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Successful POST request": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Status code name has string": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body success": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				403
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Successful POST request": true,
+					"Status code name has string": true,
+					"Response body success": true,
+					"Content-Type is present": true
+				}
+			]
+		},
+		{
+			"id": "0e510870-ccc9-46ab-b834-9418f1f67282",
+			"name": "Update a post",
+			"url": "https://jsonplaceholder.typicode.com//posts/1",
+			"time": 392,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Your test name": true,
+				"Content-Type is present": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Your test name": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				392
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Your test name": true,
+					"Content-Type is present": true
+				}
+			]
+		},
+		{
+			"id": "b9582f4d-5ea7-4755-a2f2-b5cc43b871b4",
+			"name": "Delete a post",
+			"url": "https://jsonplaceholder.typicode.com//posts/1",
+			"time": 290,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Response body is {}": true
+			},
+			"testPassFailCounts": {
+				"Response body is {}": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				290
+			],
+			"allTests": [
+				{
+					"Response body is {}": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1318,
+	"collection": {
+		"requests": [
+			{
+				"id": "9605f69c-31b8-4a13-a602-47273791dd7b",
+				"method": "GET"
+			},
+			{
+				"id": "e06df509-b655-4024-87a0-2facedd47080",
+				"method": "POST"
+			},
+			{
+				"id": "0e510870-ccc9-46ab-b834-9418f1f67282",
+				"method": "PUT"
+			},
+			{
+				"id": "b9582f4d-5ea7-4755-a2f2-b5cc43b871b4",
+				"method": "DELETE"
+			}
+		]
+	}
+}
